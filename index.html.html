@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A. Anumercy | Portfolio</title>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+}
+
+/* Navigation */
+
+header{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    background:#111827;
+    box-shadow:0 2px 10px rgba(0,0,0,.4);
+    z-index:1000;
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo{
+    color:#38bdf8;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* Home */
+
+.home{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:120px 8%;
+
+}
+
+.home-text h1{
+    font-size:55px;
+    color:#38bdf8;
+}
+
+.home-text h2{
+    margin:15px 0;
+}
+
+.home-text p{
+    line-height:28px;
+    max-width:500px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 35px;
+    background:#38bdf8;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0284c7;
+}
+
+.home-image img{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #38bdf8;
+    box-shadow:0 0 30px #38bdf8;
+}
+
+/* Section */
+
+section{
+    padding:90px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:35px;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+/* About */
+
+.box{
+    background:#1e293b;
+    padding:35px;
+    border-radius:15px;
+    line-height:30px;
+    box-shadow:0 0 15px rgba(0,0,0,.4);
+     border: 2px solid #5b6f91;
+}
+
+/* Skills */
+.mind{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    transition:.4s;
+    font-size: 20px;
+    border: 2px solid #5b6f91;
+
+}
+
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    transition:.4s;
+    border: 2px solid #5b6f91;
+    
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card i{
+    font-size:55px;
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+/* Projects */
+
+#projects .card{
+    min-height:220px;
+}
+
+/* Education */
+
+#education .box{
+    text-align:center;
+}
+
+/* Contact */
+
+#contact .card i{
+    font-size:45px;
+    margin-bottom:15px;
+
+}
+
+#contact .card p{
+    margin-top:10px;
+}
+
+/* Footer */
+
+footer{
+    background:#38bdf8;
+    text-align:center;
+    padding:20px;
+    color:white;
+    margin-top:40px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:15px;
+}
+
+nav ul li{
+    margin:10px;
+}
+
+.home{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.home-image img{
+    width:250px;
+    height:250px;
+    margin-bottom:30px;
+}
+
+.home-text h1{
+    font-size:40px;
+}
+
+.title{
+    font-size:30px;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+}
+    </style>
+    
+</head>
+<body>
+
+<!-- Navigation -->
+<header>
+    <nav>
+        <h2 class="logo">AM</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Home -->
+
+<section id="home" class="home">
+
+<div class="home-text">
+
+<h3>Hello, I'm</h3>
+
+<h1>A. Anumercy</h1>
+
+<h2 style="font-size: 30px;">UI/UX Designer</h2>
+
+<p>
+Building responsive, modern, and user-friendly web experiences.
+ Final-year Computer Science engineering student at Sardar Raja College. 
+Passionate about UI/UX Design and Full Stack Development.
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+<a href="https://www.linkedin.com/in/anumercy-undefined-478b823a9?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="btn"> linkedin</a>
+
+<a href="https://github.com/mercy2006anu/Web.git" class="btn">Githup</a>
+
+
+</div>
+
+<div class="home-image">
+
+<img src="poto.jpeg" alt="Profile">
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+
+
+<div class="box">
+
+    <h2 class="title">About Me</h2>
+
+<p style="font-size: 20px;">
+
+                 I am <b>A. Anumercy</b>, <br>
+                 a Final Year B.E Computer Science and Engineering student at Sardar Raja College of Engineering.
+
+I enjoy creating modern websites and mobile application designs.
+
+I have knowledge in HTML, CSS and UI/UX Design using Figma.
+
+Currently, I am learning Full Stack Development and improving my web development skills.<br><br><br>
+
+
+
+
+</p>
+<div class="cards">
+<div class="card">
+<i class="fa-brands fa-figma"></i>
+<h2>Expected Graduation</h2>
+<p>2027</p><br>
+</div>
+
+<div class="card">
+<i class="fa-brands fa-figma"></i>
+<h2>Internship</h2>
+<p>2</p><br>
+</div>
+
+<div class="card">
+<i class="fa-brands fa-figma"></i>
+<h2>project</h2>
+<p>1</p><br>
+</div>
+
+<div class="card">
+<i class="fa-brands fa-figma"></i>
+<h2>
+Current year</h2>
+<p>Final year</p>
+</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+<div class="mind">
+
+<h2 class="title">Skills</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-brands fa-figma"></i>
+
+<h3>Figma</h3>
+
+<p>UI / UX Design</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-brands fa-html5"></i>
+
+<h3>HTML</h3>
+
+<p>Responsive Web Design</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-brands fa-css3-alt"></i>
+
+<h3>CSS</h3>
+
+<p>Modern Styling</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-code"></i>
+
+<h3>Full Stack</h3>
+
+<p>Learning</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- Projects -->
+
+<section id="projects">
+
+    
+
+    <div class="cards">
+
+       
+        <div class="card">
+
+             <h2 class="title">Projects</h2>
+
+
+            <i class="fa-solid fa-mobile-screen-button"></i>
+
+            <h3>Vedacraft Mobile Application</h3><br>
+
+            <p>
+                Designed a modern UI/UX mobile application using
+                Figma for the Vedacraft Software Platform.<br>
+                Created user-friendly screens with attractive layouts.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Education -->
+
+<section id="education">
+
+    
+
+    <div class="card">
+
+        <h2 class="title">Education</h2><br>
+
+        <h3>B.E Computer Science and Engineering</h3>
+
+        <br>
+
+        <p><b>College :</b> Sardar Raja College of Engineering</p>
+
+        <p><b>Year :</b> Final Year</p>
+
+        <p><b>Graduation :</b> 2027</p>
+
+    </div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+    <div class="card">
+
+     <h2 class="title">Contact Me</h2><br>
+
+    <div class="cards">
+
+        
+
+        <div class="card">
+
+           
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <h3>Email</h3>
+
+            <p>anumercy733@gmail.com</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <h3>Phone</h3>
+
+            <p>7092830241</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>Location</h3>
+
+            <p>Your Location</p>
+
+        </div>
+
+    </div>
+    
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <p>© 2027 A. Anumercy | All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
